@@ -1,0 +1,27 @@
+{
+  "name": "emby-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for querying an Emby server over its HTTP API.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "emby-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.11.0",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
